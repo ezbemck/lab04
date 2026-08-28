@@ -1,0 +1,6 @@
+# Private files, never track these
+secret.txt
+
+#operating system junk
+.DS_Store
+thumbs.db
