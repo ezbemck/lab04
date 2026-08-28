@@ -4,3 +4,6 @@ secret.txt
 #operating system junk
 .DS_Store
 thumbs.db
+
+# Ignore all log files
+*.log
